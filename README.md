@@ -1,5 +1,7 @@
 # Urine and plasma metabolite panel for multi-cancer detection
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25392204.svg)](https://doi.org/10.5281/zenodo.25392204)
+
 R code for the paper "A urine and plasma metabolite panel enables multi-cancer detection with supervised and unsupervised learning".
 
 The panel comprises four metabolites measured by mass spectrometry: creatine riboside (CR), N-acetylneuraminic acid (NANA), cortisol sulfate (CS) and CPG. The script reproduces every number, table and figure in the paper from the participant-level data.
@@ -44,7 +46,13 @@ The random seed is fixed (`set.seed(2026)`). Bootstrap confidence intervals and 
 
 ## Data availability
 
-Participant-level data are not included in this repository. Access is described in the Data availability statement of the paper.
+Participant-level data are not included in this repository. De-identified individual participant data underlying all reported analyses are available for non-commercial academic research on reasonable request to the corresponding authors of the paper. Data are not publicly available because they derive from human participants and participant consent and institutional policies do not permit open release. Requests will be answered within 4 weeks. Access requires an approved research proposal, a signed data-use agreement and approval by the NCI institutional review board and, where applicable, by the institutions that contributed the samples.
+
+## Citation
+
+If you use this code, please cite the paper and the archived code:
+
+Code: https://doi.org/10.5281/zenodo.25392204
 
 ## License
 
